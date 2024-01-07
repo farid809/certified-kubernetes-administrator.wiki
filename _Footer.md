@@ -1,0 +1,1 @@
+![image](https://github.com/farid809/certified-kubernetes-administrator/assets/19210908/f3edbe14-9dae-4d80-ba64-1b6cf7558a8c)![image](https://github.com/farid809/certified-kubernetes-administrator/assets/19210908/b421cc91-201f-42ce-b208-b44c43f4ef0f)
